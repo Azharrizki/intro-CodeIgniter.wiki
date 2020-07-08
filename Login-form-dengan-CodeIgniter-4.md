@@ -12,3 +12,16 @@
 ![Screenshot (33)](https://user-images.githubusercontent.com/58629176/86890519-9f605f80-c127-11ea-95ee-f646dc972ca5.png)
 7. buat user_view.php difolder views isikan coding dibawah untuk tampilan home
 ![Screenshot (34)](https://user-images.githubusercontent.com/58629176/86890526-a25b5000-c127-11ea-838e-4d70028c1646.png)
+
+***
+Hasil :
+> tampilan awal form
+![Screenshot (35)](https://user-images.githubusercontent.com/58629176/86899848-b9ed0580-c134-11ea-97a4-cd57b952d4fa.png)
+> tampilan ketika klik button login tetapi kita belom mengisikan email dan password 
+![Screenshot (38)](https://user-images.githubusercontent.com/58629176/86899844-b9546f00-c134-11ea-8dd5-85b47b1d650a.png)
+> tampilan ketika password/email kita salah
+![Screenshot (36)](https://user-images.githubusercontent.com/58629176/86899830-b6f21500-c134-11ea-9351-3f6589f87ab8.png)
+> tampilan home
+![Screenshot (37)](https://user-images.githubusercontent.com/58629176/86899841-b8bbd880-c134-11ea-98b3-170588aa5943.png)
+
+
