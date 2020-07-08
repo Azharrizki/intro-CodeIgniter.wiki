@@ -1,3 +1,5 @@
+## Muhammad azhar rizki / 1800016137 / Tekweb Lanjut B
+
 1. Buatlah databasenya lalu buat tabel user dan sesuaikan struktur tabelnya seperti dibawah 
 ![Screenshot (28)](https://user-images.githubusercontent.com/58629176/86890534-a4bdaa00-c127-11ea-8211-2d06c91c5bdf.png)
 2. sesuaikan setting database.php seperti dibawah ini agar dapat membaca database yg sudah kita buat tadi
