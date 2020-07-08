@@ -2,7 +2,7 @@
 ![Screenshot (28)](https://user-images.githubusercontent.com/58629176/86890534-a4bdaa00-c127-11ea-8211-2d06c91c5bdf.png)
 2. sesuaikan setting database.php seperti dibawah ini agar dapat membaca database yg sudah kita buat tadi
 ![Screenshot (29)](https://user-images.githubusercontent.com/58629176/86890545-a6876d80-c127-11ea-90a0-bcfab21bf1f4.png)
-3. buat M_user.php pada models dan isi koding seperti dibawah agar aplikasi yg kita buat dapat membaca tabel user
+3. buat M_user.php pada models dan buat function get_data agar aplikasi yg kita buat dapat membaca tabel user
 ![Screenshot (30)](https://user-images.githubusercontent.com/58629176/86890477-8eafe980-c127-11ea-832d-70c69b2f1013.png)
 4. Buat login.php pada Controllers dan buat function index, login dan logout
 ![Screenshot (31)](https://user-images.githubusercontent.com/58629176/86890484-92437080-c127-11ea-8e03-63064ee7079f.png)
