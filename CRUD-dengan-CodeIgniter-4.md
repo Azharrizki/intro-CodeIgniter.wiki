@@ -1,13 +1,16 @@
-Tugas : 
+**Tugas :**
 * Tambahkan link 'Tambah'  untuk menampilkan form Add Data
 * Tambahkan peringatan (alert) "Apakah anda yakin untuk menghapus data?" ketika link Delete di klik seperti pada gambar di attachment 
 * Gabungkan dengan form login yang telah anda kerjakan kemarin, setelah login berhasil, akan membuka halaman tampilan daftar user.
-
+ 
 **Langkah-Langkah**
-
+1. Untuk databasenya kita gunakan database yg minggu lalu.
 ![image](https://user-images.githubusercontent.com/58629176/87767312-ab919e80-c844-11ea-8311-1125aa42f32a.png)
+2. Tambahkan fungsi getUser untuk mengambil data tabel dari database, saveUser untuk menyimpan data dari Modal tambah data, updateUser untuk menyimpan perubahan data dari halaman user_edit.php, deleteUser untuk menghapus data
 ![Screenshot (85)](https://user-images.githubusercontent.com/58629176/87703769-890c7080-c7c5-11ea-8944-ea114a7cacc4.png)
+3. buat controller login dan sesuaikan codingan seperti dibawah
 ![Screenshot (86)](https://user-images.githubusercontent.com/58629176/87703773-89a50700-c7c5-11ea-94f1-c239290d0c17.png)
+4. pada controller user kita tambahkan fungsi add_new, save, edit, updateData, delete dan sesuaikan codinganya 
 ![Screenshot (87)](https://user-images.githubusercontent.com/58629176/87703708-7a25be00-c7c5-11ea-8d79-9a6b1a43a778.png)
 ![Screenshot (88)](https://user-images.githubusercontent.com/58629176/87703711-7bef8180-c7c5-11ea-8b99-1bb7fa307b9b.png)
 ![Screenshot (89)](https://user-images.githubusercontent.com/58629176/87703714-7c881800-c7c5-11ea-9110-3a20ad4f12b1.png)
