@@ -1,9 +1,10 @@
-Fitur yg ditambahkan : 
+Tugas : 
 * Tambahkan link 'Tambah'  untuk menampilkan form Add Data
 * Tambahkan peringatan (alert) "Apakah anda yakin untuk menghapus data?" ketika link Delete di klik seperti pada gambar di attachment 
 * Gabungkan dengan form login yang telah anda kerjakan kemarin, setelah login berhasil, akan membuka halaman tampilan daftar user.
 
 **Langkah-Langkah**
+
 ![image](https://user-images.githubusercontent.com/58629176/87767312-ab919e80-c844-11ea-8311-1125aa42f32a.png)
 ![Screenshot (85)](https://user-images.githubusercontent.com/58629176/87703769-890c7080-c7c5-11ea-8944-ea114a7cacc4.png)
 ![Screenshot (86)](https://user-images.githubusercontent.com/58629176/87703773-89a50700-c7c5-11ea-94f1-c239290d0c17.png)
