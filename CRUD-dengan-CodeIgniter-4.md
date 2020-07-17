@@ -21,7 +21,7 @@
 ![Screenshot (91)](https://user-images.githubusercontent.com/58629176/87703731-801b9f00-c7c5-11ea-8759-7729f80efc64.png)
 ![Screenshot (92)](https://user-images.githubusercontent.com/58629176/87703735-80b43580-c7c5-11ea-9c8e-a8581f20ae3d.png)
 ![Screenshot (93)](https://user-images.githubusercontent.com/58629176/87703739-81e56280-c7c5-11ea-99a7-9477f00e5daf.png)
-7. Untuk user_edit.php
+7. Untuk user_edit.php, setelah itu kita git bash folder aplikasinya dan masukan perintah _php spark serve_ lalu pada browser kita masuk ke _localhost:8080_
 ![Screenshot (94)](https://user-images.githubusercontent.com/58629176/87703742-827df900-c7c5-11ea-970d-b4171b402741.png)
 ***
 Hasil codingan diatas : 
